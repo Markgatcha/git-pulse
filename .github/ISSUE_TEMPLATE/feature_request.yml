@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest an improvement or new capability for git-pulse
+title: 'feat: '
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Great feature requests start with the user problem. Tell us what workflow feels broken or tedious today.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What developer problem are you trying to solve?
+      placeholder: I need a weekly digest that highlights team-level review bottlenecks across multiple orgs.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the ideal user experience.
+      placeholder: Add `git-pulse digest --weekly` with trend comparisons and top risk areas.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What are you doing today instead?
+      placeholder: I manually inspect GitHub notifications, Actions, and open review requests every morning.
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and constraints
+      description: Call out API limits, auth needs, output constraints, or workflow expectations.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues before opening this request
+          required: true
+        - label: This request is about developer workflow value, not only implementation preference
+          required: true

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">git-pulse terminal preview</title>
+  <desc id="desc">Animated ASCII-style terminal preview showing git-pulse mission control output.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#08111f" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="640" rx="24" fill="url(#bg)" />
+  <rect x="40" y="40" width="1120" height="560" rx="18" fill="#0f172a" stroke="#1f2937" />
+  <circle cx="84" cy="74" r="10" fill="#ef4444" />
+  <circle cx="114" cy="74" r="10" fill="#f59e0b" />
+  <circle cx="144" cy="74" r="10" fill="#10b981" />
+  <text x="180" y="81" fill="#94a3b8" font-family="Consolas, Menlo, monospace" font-size="24">git-pulse mission control</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="24">
+    <text x="72" y="140" fill="#34d399">$ git-pulse pulse --dashboard</text>
+    <text x="72" y="188" fill="#22c55e">git-pulse mission control</text>
+    <text x="72" y="224" fill="#94a3b8">2 PRs need attention, 1 workflow is failing, 1 stale issue across 3 repositories.</text>
+
+    <text x="72" y="278" fill="#f472b6">╭─ PR Queue ───────────────────────────────────────────────────────────────╮</text>
+    <text x="72" y="312" fill="#e5e7eb">│ Markgatcha/git-pulse  #18  Fix flaky digest snapshots   review_required │</text>
+    <text x="72" y="346" fill="#fca5a5">│ github/docs           #92  Tighten action cache key     failing checks  │</text>
+    <text x="72" y="380" fill="#f472b6">╰──────────────────────────────────────────────────────────────────────────╯</text>
+
+    <text x="72" y="432" fill="#38bdf8">recent activity</text>
+    <text x="72" y="466" fill="#e5e7eb">[42m ago] Markgatcha/git-pulse — markgatcha pushed 2 commit(s) to main.</text>
+    <text x="72" y="500" fill="#fde68a">[38m ago] Markgatcha/git-pulse — review requested on PR #18.</text>
+    <text x="72" y="534" fill="#86efac">[31m ago] Markgatcha/git-pulse — new-fan starred Markgatcha/git-pulse.</text>
+
+    <text x="72" y="580" fill="#a78bfa">burnout watch: MODERATE (48/100)</text>
+    <text x="486" y="580" fill="#60a5fa">██████████░░░░░░░░░░</text>
+    <text x="868" y="580" fill="#22c55e">q quit · r refresh · / filter</text>
+    <rect x="1110" y="560" width="16" height="26" fill="#22c55e">
+      <animate attributeName="opacity" values="1;1;0;0;1" dur="1.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
